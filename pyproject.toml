@@ -55,8 +55,10 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   # Python 3.13 is included in the supported range
   "Programming Language :: Python :: 3.13",
-  # Python 3.14 is the latest tested version
+  # Python 3.14 is included in the supported range
   "Programming Language :: Python :: 3.14",
+  # Python 3.15 is the latest tested version
+  "Programming Language :: Python :: 3.15",
   # The package provides subprocess management utilities useful during software development
   "Topic :: Software Development",
   # The package is distributed as an importable library, not a standalone application
