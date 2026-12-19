@@ -38,13 +38,13 @@ class LiveSubProcessFactory:
         """Create a platform-appropriate realtime stdout displaying process for a Popen object.
 
         On Windows, asyncio.add_reader() is not supported for pipe fds, so a thread-based
-        RealtimeStdoutDisplayingPopenByRealtimePipeReaderProcess is used instead.
+        LivePipeReader is used instead.
 
         Args:
             popen: The Popen object whose stdout and stderr will be read.
 
         Returns:
-            RealtimeStdoutDisplayingPopenByLoopProcess on POSIX, or RealtimeStdoutDisplayingPopenByRealtimePipeReaderProcess on Windows.
+            LivePopenByLoop on POSIX, or LivePipeReader on Windows.
         """
         if os.name == "nt":  # pragma: no cover
             return LivePipeReader(popen)

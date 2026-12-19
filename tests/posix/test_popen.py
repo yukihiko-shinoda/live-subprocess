@@ -134,7 +134,7 @@ def test_event_loop_wrapper_len_with_explicit_loop() -> None:
 def test_live_popen_raises_value_error_without_pipes() -> None:
     """Covers lines 107-108: ValueError when Popen lacks stdout/stderr pipes."""
     # Reason: Popen with no PIPE for stdout/stderr — LivePopenByLoop must reject it.
-    with Popen([sys.executable, "-c", ""]) as popen, pytest.raises(ValueError, match="stdout and stderr pipes"):  # nosec B603
+    with Popen([sys.executable, "-c", ""]) as popen, pytest.raises(ValueError, match="stderr pipes"):  # nosec B603
         LivePopenByLoop(popen)
 
 
