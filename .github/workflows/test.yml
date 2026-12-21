@@ -18,7 +18,7 @@ jobs:
         sudo apt install -y ffmpeg
       setup-command-windows: choco install ffmpeg
   call-workflow-lint:
-    uses: yukihiko-shinoda/reusable-workflow-invoke-lint-lint/.github/workflows/workflow.yml@3718638ffcd3a5e5b851bee1ba522cdb4a5513b2  # v1.0.0
+    uses: yukihiko-shinoda/reusable-workflow-invoke-lint-lint/.github/workflows/workflow.yml@c687e684da81bf5ef696ec2331bace75196dead5  # v1.0.0
     with:
       enable-xenon: false
   # Single required status check for branch protection,
